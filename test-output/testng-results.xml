@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="4" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-22T20:24:11 IST" name="Suite" finished-at="2026-03-22T20:25:45 IST" duration-ms="93835">
+    <groups>
+      <group name="Purchase">
+        <method signature="Ecommerce.submitOrder(java.util.HashMap)[pri:0, instance:seleniumProject.Tests.Ecommerce@3232a28a]" name="submitOrder" class="seleniumProject.Tests.Ecommerce"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2026-03-22T20:24:11 IST" name="SubmitOrder" finished-at="2026-03-22T20:25:44 IST" duration-ms="93824">
+      <class name="seleniumProject.Tests.Ecommerce">
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:seleniumProject.Tests.Ecommerce@3232a28a]" started-at="2026-03-22T20:24:11 IST" name="launchApp" finished-at="2026-03-22T20:24:15 IST" duration-ms="4544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:seleniumProject.Tests.Ecommerce@3232a28a]" started-at="2026-03-22T20:24:15 IST" name="submitOrder" data-provider="credentials" finished-at="2026-03-22T20:24:59 IST" duration-ms="43266" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Karthi123, product=ADIDAS ORIGINAL, email=karthitwin30@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="close()[pri:0, instance:seleniumProject.Tests.Ecommerce@3232a28a]" started-at="2026-03-22T20:24:59 IST" name="close" finished-at="2026-03-22T20:24:59 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:seleniumProject.Tests.Ecommerce@3232a28a]" started-at="2026-03-22T20:24:59 IST" name="launchApp" finished-at="2026-03-22T20:25:01 IST" duration-ms="2161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:seleniumProject.Tests.Ecommerce@3232a28a]" started-at="2026-03-22T20:25:01 IST" name="submitOrder" data-provider="credentials" finished-at="2026-03-22T20:25:44 IST" duration-ms="43271" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Shetty123, product=ZARA COAT 3, email=shetty14@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="close()[pri:0, instance:seleniumProject.Tests.Ecommerce@3232a28a]" started-at="2026-03-22T20:25:44 IST" name="close" finished-at="2026-03-22T20:25:44 IST" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- seleniumProject.Tests.Ecommerce -->
+    </test> <!-- SubmitOrder -->
+    <test started-at="2026-03-22T20:25:45 IST" name="ErrorValidation" finished-at="2026-03-22T20:25:45 IST" duration-ms="0">
+    </test> <!-- ErrorValidation -->
+  </suite> <!-- Suite -->
+</testng-results>
